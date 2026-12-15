@@ -1,3 +1,3 @@
 # apnacollege-demo
 this is my first Git Repository
-Author SMRITI
+Author Smriti Singh
